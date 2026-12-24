@@ -1,0 +1,20 @@
+
+# Data Processing
+numpy
+pandas
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# PDF Processing
+pymupdf
+
+# Environment Management
+python-dotenv
+
+nltk
+spacy
